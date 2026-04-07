@@ -1,0 +1,39 @@
+# Node modules
+/Handloompro-main/node_modules/
+/handloom-backend/node_modules/
+
+# Environment files
+*.env
+**/*.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local env files
+.env.local
+.env.*.local
+
+# Build output
+/Handloompro-main/dist/
+/Handloompro-main/build/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Optional lock files to ignore if you're managing dependencies manually
+package-lock.json
+**/package-lock.json
+
+# Ignore generated supabase files if any
+supabase/*.json
